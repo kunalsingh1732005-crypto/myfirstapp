@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple sun and cloud glyph -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34a10,10 0 1,0 0.001,0z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,64c0,-6.627 5.373,-12 12,-12c1.694,0 3.303,0.35 4.757,0.982c2.207,-3.572 6.151,-5.982 10.743,-5.982c6.903,0 12.5,5.597 12.5,12.5c0,0.833 -0.083,1.647 -0.241,2.435C77.061,63.94 79,66.74 79,70c0,4.418 -3.582,8 -8,8H42c-4.418,0 -8,-3.582 -8,-8c0,-3.728 2.551,-6.845 6,-7.72z"/>
+</vector>
